@@ -1,16 +1,17 @@
 
 
-
-
-      <div class="card" style="width: 18rem;">
-  <img src="{{productData.image}}" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">{{productData.title}}</h5>
-    <h6 class="card-text">{{productData.description}}</h6>
-   
-    <a class="btn btn-primary" [routerLink]="['/product', productData.id]">
-  Buy Now
-</a>
+<div class="card watch-card h-100">
+  <div class="img-wrapper">
+    <img [src]="productData.image" class="card-img-top watch-img" [alt]="productData.name">
+  </div>
+  <div class="card-body d-flex flex-column text-center">
+    <p class="brand-name text-uppercase mb-1">{{productData.brand}}</p>
+    <h5 class="card-title product-name mb-2">{{productData.name}}</h5>
+    <p class="card-text product-price mb-3">${{productData.price}}</p>
+    <div class="mt-auto">
+      <a class="btn btn-elegant w-100" [routerLink]="['/product', productData.id]">
+        View Details
+      </a>
+    </div>
   </div>
 </div>
-    

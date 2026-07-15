@@ -1,12 +1,12 @@
 import { ChangeDetectorRef, Component } from '@angular/core';
 import { Card } from "../card/card";
-import { NgClass } from "../../../node_modules/@angular/common/types/_common_module-chunk";
+import { CommonModule } from '@angular/common';
 import { ApiService } from '../api-service';
 
 @Component({
   selector: 'app-product',
   
-  imports: [Card],
+  imports: [Card, CommonModule],
   templateUrl: './product.html',
   styleUrl: './product.css',
 })

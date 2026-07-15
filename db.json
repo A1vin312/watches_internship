@@ -1,0 +1,68 @@
+{
+  "watches": [
+    {
+      "id": "1",
+      "name": "Chronograph Prestige",
+      "brand": "Lumina",
+      "price": 1250,
+      "description": "A masterclass in precision and elegance. Features a midnight blue dial with rose gold accents.",
+      "image": "images/blue.png"
+    },
+    {
+      "id": "2",
+      "name": "Minimalist Classic",
+      "brand": "Aether",
+      "price": 850,
+      "description": "True elegance lies in simplicity. An ultra-thin case with a premium black leather strap.",
+      "image": "images/leather.png"
+    },
+    {
+      "id": "3",
+      "name": "Oceanic Diver",
+      "brand": "Valiant",
+      "price": 3200,
+      "description": "Engineered for the deep, designed for the boardroom. Stainless steel with a sapphire crystal face.",
+      "image": "images/diver.png"
+    },
+    {
+      "id": "4",
+      "name": "Celestial Tourbillon",
+      "brand": "Astro",
+      "price": 5400,
+      "description": "Experience gravity-defying accuracy with an exposed tourbillon mechanism and gold finish.",
+      "image": "images/leather.png"
+    },
+    {
+      "id": "5",
+      "name": "The Executive",
+      "brand": "Monarch",
+      "price": 2100,
+      "description": "A statement of power. Features a diamond-encrusted bezel and a solid platinum band.",
+      "image": "images/blue.png"
+    },
+    {
+      "id": "6",
+      "name": "Vintage Pilot",
+      "brand": "Aero",
+      "price": 1150,
+      "description": "Inspired by 1940s aviation. Rugged yet sophisticated with oversized numerals and a distressed leather strap.",
+      "image": "images/leather.png"
+    },
+    {
+      "id": "7",
+      "name": "Titanium Smart Ultra",
+      "brand": "TechNoir",
+      "price": 899,
+      "description": "The ultimate smartwatch for extreme conditions. Rugged titanium case with a brilliant OLED display and advanced health tracking.",
+      "image": "images/smart.png"
+    },
+    {
+      "id": "8",
+      "name": "Quantum Pro Watch",
+      "brand": "NexGen",
+      "price": 550,
+      "description": "Seamlessly blends digital convenience with an elegant analog aesthetic. Track your fitness while looking sharp at the office.",
+      "image": "images/smart.png"
+    }
+  ]
+}

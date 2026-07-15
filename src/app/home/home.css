@@ -1,9 +1,7 @@
-/* Page Background */
 body {
     background-color: #f8f9fa;
 }
 
-/* Carousel */
 .carousel {
     margin: 20px auto;
     max-width: 900px;
@@ -15,7 +13,6 @@ body {
     background-color: #fff;
 }
 
-/* Accordion */
 .accordion {
     max-width: 900px;
     margin: 30px auto;
@@ -38,7 +35,53 @@ body {
     text-align: justify;
 }
 
-/* Hover Effect */
 .accordion-button:hover {
     background-color: #e9ecef;
+}
+
+.home-container {
+  background-color: var(--elegant-bg);
+  min-height: 100vh;
+}
+
+.carousel-item img {
+  filter: brightness(0.9);
+}
+
+.carousel-caption {
+  bottom: 20%;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid var(--elegant-gold);
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: var(--elegant-surface);
+  color: var(--elegant-gold);
+  box-shadow: inset 0 -1px 0 rgba(0,0,0,.125);
+}
+
+.accordion-button:focus {
+  border-color: var(--elegant-gold);
+  box-shadow: 0 0 0 0.25rem rgba(179, 139, 77, 0.25);
+}
+
+.accordion-item {
+  background-color: var(--elegant-surface);
+  border: 1px solid #eaeaea;
+}
+
+.accordion-body {
+  color: var(--elegant-text-secondary);
+  line-height: 1.6;
+}
+
+.feature-box {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.08);
 }
